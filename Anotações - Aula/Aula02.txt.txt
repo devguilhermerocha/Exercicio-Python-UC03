@@ -1,0 +1,17 @@
+Entrada de dados:
+
+#antes (Entrada estática)
+>>> nome = "Guilherme"
+
+#input (Entrada a partir da informações)
+>>> nome = input("Informe seu nome: ")
+
+Tipos de Dados:
+> Literal (TEXTO)
+> Inteiros (Números Inteiros)
+> Float (Números Flutuantes)
+
+#int > integer = N°(Números Inteiros)
+#str > string = "TEXTO"
+#float = N°(Números Geral)
+#bool = Verdadeiro ou Falso

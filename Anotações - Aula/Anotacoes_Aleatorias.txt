@@ -1,0 +1,30 @@
+cor de texto sendo: PRETO, VERMELHO, VERDE, AMARELO, AZUL, MAGENTA, CIANO E BRANCO
+N°                  30,    31,       32,    33,      34,   35,      36,     37
+
+formatação de texto: NEGRITO, SUBILINHADO, TEXTO PISCANDO, INVERTIDO, RESENT
+N°                   1        4            5               7          0  
+
+
+
+
+Atalho VSCode
+> Abrir o Command Palette
+    Ctrl + Shift + P
+
+> Copiar Linha
+    Shift + Alt + ( ↑ ↓ )
+
+> Mover Linha
+    Alt + ( ↑ ↓ )
+
+> Apagar Linha
+    Ctrl + Shift + K
+
+> Comentar Linha
+    Ctrl + /
+
+> Selecionar Todas as Ocorrências
+    Ctrl + Shift + L
+
+> Abrir ou Fechar Barra Lateral
+    Ctrl + B

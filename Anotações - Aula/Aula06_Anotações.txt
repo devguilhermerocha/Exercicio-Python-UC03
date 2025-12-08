@@ -1,0 +1,6 @@
+Lista >> coleção ordenada e mutável de itens, onde pode:
+•adicionar elemento >> append()
+•remover elemento >> remove(item), pop(index)
+•adicionar elemento na posição escolhida  >> insert(index, item)
+
+•Para ver o tamanho da lista usa >> len() #length - tamanho
